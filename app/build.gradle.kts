@@ -29,6 +29,8 @@ dependencies {
     implementation("com.google.android.material:material:1.12.0")
     // Bundled model: available on-device without downloading a model at first launch.
     implementation("com.google.mlkit:image-labeling:17.0.9")
+    // ONNX Runtime: runs the image/text embedding model locally on Android.
+    implementation("com.microsoft.onnxruntime:onnxruntime-android:1.25.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.9.0")
 }
