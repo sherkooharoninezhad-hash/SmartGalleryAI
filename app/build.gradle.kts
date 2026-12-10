@@ -9,10 +9,10 @@ android {
 
     defaultConfig {
         applicationId = "com.sherkoo.smartgallery"
-        minSdk = 23
+        minSdk = 35
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "2.0"
     }
 
     compileOptions {
